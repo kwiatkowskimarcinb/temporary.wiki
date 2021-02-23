@@ -1,3 +1,4 @@
 # Welcome to the temporary wiki!
 
-This is a temporary repository.
+`This is a temporary repository.`
+
